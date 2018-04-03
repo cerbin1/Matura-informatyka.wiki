@@ -37,16 +37,26 @@ Informacje odnośnie egzaminu:
 5. Członkowie zespołu nadzorującego rozdają zdającym zabezpieczone arkusze egzaminacyjne do tej części egzaminu.
 
 6. W czasie drugiej części egzaminu:
+
 a. każdy zdający otrzymuje arkusz egzaminacyjny i nośnik DANE zawierający pliki do zadań tego arkusza egzaminacyjnego
+
 b. zdający sam interpretuje treść otrzymanych zadań i nie może zadawać pytań dotyczących ich rozumienia i interpretacji, a członkowie zespołu nadzorującego oraz administrator (opiekun  pracowni) nie mogą odpowiadać zdającym na ewentualne pytania dotyczące zadań ani sugerować interpretacji
+
 c. zdający nie ma potrzeby sprawdzania poprawności danych w plikach do zadań egzaminacyjnych; są one poprawne
+
 d. obowiązkiem zdającego jest zapisywanie efektów swojej pracy nie rzadziej niż co 10 minut w katalogu (folderze) o nazwie zgodnej z jego numerem PESEL (a w przypadku braku numeru PESEL – serią i numerem paszportu lub innego dokumentu potwierdzającego tożsamość), znajdującym się na pulpicie, oraz na pendrivie, aby w przypadku awarii sprzętu możliwe było kontynuowanie pracy na innym stanowisku.
 
+
 7. Zdający zobowiązany jest dokumentować drugą część egzaminu w następujący sposób: 
+
 a. wszystkie swoje pliki zdający przechowuje w katalogu (folderze) o nazwie zgodnej z jego numerem PESEL (a w przypadku braku numeru PESEL – serią i numerem paszportu lub innego dokumentu potwierdzającego tożsamość); foldery o innych nazwach nie będą kopiowane do sprawdzania
+
 b. jeśli rozwiązanie zadania lub jego części przedstawia algorytm lub program komputerowy, to zdający zapisuje go w tym języku programowania, który wybrał przed egzaminem (zarówno w pierwszej, jak i w drugiej części egzaminu)
+
 c. jeśli rozwiązaniem zadania lub jego części jest program komputerowy, zdający zobowiązany jest umieścić w katalogu (folderze) o nazwie zgodnej z jego numerem PESEL (a w przypadku braku numeru PESEL – serią i numerem paszportu lub innego dokumentu potwierdzającego tożsamość) wszystkie utworzone przez siebie pliki w wersji źródłowej (nieskompilowanej)
+
 d. pliki oddawane do oceny zdający nazywa dokładnie tak, jak polecono w treściach zadań lub zapisuje pod nazwami (wraz z rozszerzeniem zgodnym z zadeklarowanym oprogramowaniem), jakie podaje w arkuszu egzaminacyjnym; pliki o innych nazwach nie będą sprawdzane przez egzaminatorów
+
 e. przed upływem czasu przeznaczonego na drugą część egzaminu zdający powinien zapisać w katalogu (folderze) o nazwie zgodnej z jego numerem PESEL (a w przypadku braku numeru PESEL – serią i numerem paszportu lub innego dokumentu potwierdzającego tożsamość) ostateczną wersję plików przeznaczonych do oceny, w tym pliki z komputerową realizacją rozwiązań utworzone przez zdającego w programach użytkowych bądź języku programowania.
 
 8. W przypadku awarii komputera zdający natychmiast informuje o tym zespół nadzorujący. Jeśli próba usunięcia awarii nie powiedzie się w ciągu 5 minut, to zdający jest kierowany do zapasowego stanowiska komputerowego w sali egzaminacyjnej (wyposażonego w takie samo oprogramowanie). W sytuacji opisanej wyżej zdający otrzymuje tyle dodatkowego czasu, ile trwała przerwa w pracy  (czas od zgłoszenia awarii do momentu ponownego podjęcia pracy).
