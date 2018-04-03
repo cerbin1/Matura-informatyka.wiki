@@ -59,6 +59,7 @@ d. pliki oddawane do oceny zdający nazywa dokładnie tak, jak polecono w treśc
 
 e. przed upływem czasu przeznaczonego na drugą część egzaminu zdający powinien zapisać w katalogu (folderze) o nazwie zgodnej z jego numerem PESEL (a w przypadku braku numeru PESEL – serią i numerem paszportu lub innego dokumentu potwierdzającego tożsamość) ostateczną wersję plików przeznaczonych do oceny, w tym pliki z komputerową realizacją rozwiązań utworzone przez zdającego w programach użytkowych bądź języku programowania.
 
+
 8. W przypadku awarii komputera zdający natychmiast informuje o tym zespół nadzorujący. Jeśli próba usunięcia awarii nie powiedzie się w ciągu 5 minut, to zdający jest kierowany do zapasowego stanowiska komputerowego w sali egzaminacyjnej (wyposażonego w takie samo oprogramowanie). W sytuacji opisanej wyżej zdający otrzymuje tyle dodatkowego czasu, ile trwała przerwa w pracy  (czas od zgłoszenia awarii do momentu ponownego podjęcia pracy).
 
 
