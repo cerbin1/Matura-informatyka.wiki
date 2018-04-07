@@ -1,0 +1,68 @@
+Rekurencja - metoda gdzie rozwiązanie problemu zależy na rozwiązaniach mniejszych części tego samego problemu (w przeciwieństwie do iteracji).
+Na przykładzie silnii, w języku Java:
+
+Iteracyjnie:
+
+public static void main(String... args) {
+    int liczba = 5;
+    int wynik = 1;
+
+    while(liczba > 0) {
+        wynik *= liczba;
+        liczba--;
+    }
+    System.out.println(wynik);
+}
+
+
+Rekurencyjnie:
+
+public static int policzSilnie(int liczba) {
+    if (liczba < 1) {
+        return 1;
+    } else {
+        return liczba * policzSilnie(liczba - 1);
+    }
+}
+
+public static void main(String... args) {
+    System.out.println(policzSilnie(5));
+}
+
+
+W obu przypadkach dostajemy ten sam wynik, 120. W przypadku iteracji dopóki liczba jest większa od 0, mnożymy wynik przez liczbę, następnie ją zmniejszamy o 1. Iteracje będą wyglądały tak:
+
+wynik = 1
+
+wynik = 1 * 5 = 5
+
+wynik = 5 * 4 = 20
+
+wynik = 20 * 3 = 60
+
+wynik = 60 * 2 = 120
+
+W przypadku rekurencji sprawdzamy, czy liczba jest mniejsza od 1, jeśli tak to zwracamy 1. Jeśli nie to zwracamy liczbę pomnożoną przez wynik z funkcji silnii przez liczbę pomniejszoną o 1. Więc dopóki liczba będzie większa od 1 będziemy wywoływać rekurencyjne funkcję, aż nie funkcja nie zwróci jakiegoś wyniku, i ten wynik będziemy używać do policzenia wartości silnii. Będzie to wyglądało tak:
+
+policzSilnie(5): 5 * policzSilnie(4)
+
+policzSilnie(4): 4 * policzSilnie(3)
+
+policzSilnie(3): 3 * policzSilnie(2)
+
+policzSilnie(2): 2 * policzSilnie(1)
+
+policzSilnie(1): 1 * policzSilnie(0)
+
+policzSilnie(0): 1
+
+
+policzSilnie(1): 1 * 1 = 1
+
+policzSilnie(2): 2 * 1 = 2
+
+policzSilnie(3): 3 * 2 = 6
+
+policzSilnie(4): 4 * 6 = 24
+
+policzSilnie(5): 5 * 24 = 120
